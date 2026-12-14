@@ -28,3 +28,10 @@ use the editor.
   own key and store it in Secrets.
 - **Secrets.** Lovable manages them. Do not put secret values in the repo.
 <!-- LOVABLE:END -->
+
+## Project rules
+
+- Site copy and data live in `src/content/` (site details, project articles, desk/journey/interests); pages only render it. Why: articles stay easy to update without touching layout.
+- Newspaper building blocks (masthead, gears, headline reveal, article panel) live in `src/components/paper/`. Why: one place for the shared print look and motion.
+- Interactive elements carry `data-*` hooks (`data-filter`, `data-open`, `data-gallery-*`, `data-reveal`, `data-theme-toggle`) and article panels are native `<dialog>` elements always present in the page. Why: `scripts/export_static.py` snapshots the running pages into plain HTML for GitHub Pages and its small script relies on those hooks.
+- After changing pages or content, re-run `python3 scripts/export_static.py` against the dev server to refresh the static GitHub Pages package. Why: the static copy is a snapshot, not a live build.
