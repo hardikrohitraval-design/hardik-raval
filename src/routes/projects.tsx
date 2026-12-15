@@ -7,7 +7,7 @@ import { categories, projects, type Category } from "@/content/projects";
 
 const title = "From Ideas to Inventions — Projects by Hardik Raval | The Hardik Times";
 const description =
-  "Feature stories on Hardik Raval's projects: a quadruped walking robot concept, a table cleaning robot, Arduino sensor builds, the Neon Highway browser game and more.";
+  "Feature stories on Hardik Raval's projects: a quadruped walking robot and a robotic arm in progress, a table cleaning robot, Arduino sensor builds, the Neon Highway browser game and more.";
 
 export const Route = createFileRoute("/projects")({
   head: () => ({

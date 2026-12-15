@@ -26,7 +26,7 @@ export type Project = {
   slug: string;
   title: string;
   category: Category;
-  status: "Concept" | "Project";
+  status: "Concept" | "Project" | "In progress";
   dek: string;
   article: string[];
   components: string[];
@@ -59,12 +59,12 @@ export const projects: Project[] = [
     slug: "quadruped-walking-robot",
     title: "Quadruped Walking Robot",
     category: "Robotics",
-    status: "Concept",
+    status: "In progress",
     dek: "A four-legged Arduino Uno robot concept with two joints per leg and front-facing obstacle detection.",
     article: [
       "Four legs, two joints each. That is the plan on the drawing board for a walking robot built around an Arduino Uno.",
       "Each leg is designed to bend at two points, giving the robot eight joints to coordinate into a walking pattern. At the front, the concept adds obstacle detection so the robot can notice what is ahead of it.",
-      "This story is filed as a concept: the design is described here as an idea being worked on, not as a finished machine.",
+      "This story is filed as work in progress: Hardik is working on the robot now, and it is described here as a build under way, not as a finished machine.",
     ],
     components: ["Arduino Uno", "Four legs, two joints per leg", "Front-facing obstacle detection"],
     technologies: ["Arduino programming", "Mechanical design", "Obstacle avoidance"],
@@ -72,6 +72,20 @@ export const projects: Project[] = [
       { src: quadruped, alt: "Ink drawing of a four-legged walking robot", caption: ILLUSTRATION },
       plates.Robotics,
     ],
+  },
+  {
+    slug: "robotic-arm",
+    title: "Robotic Arm",
+    category: "Robotics",
+    status: "In progress",
+    dek: "A robotic arm, now being worked on at the robotics bench.",
+    article: [
+      "There is a second machine on the bench. Alongside the quadruped walking robot, Hardik is working on a robotic arm.",
+      "The build is under way, so this story is filed as work in progress. The parts, the design and the pictures will be reported here as the work moves forward.",
+    ],
+    components: ["To be announced"],
+    technologies: ["Robotics"],
+    gallery: [plates.Robotics],
   },
   {
     slug: "table-cleaning-robot",
