@@ -182,9 +182,7 @@ shutil.copy("/dev-server/public/favicon.svg", OUT/"favicon.svg")
 
 1. Open your GitHub repository (for example haedik-portfolio).
 2. Upload EVERYTHING in this folder to the top level of the repository:
-   index.html, the other .html pages, styles.css, site.js, favicon.svg, .nojekyll and the assets folder.
+   index.html, the other .html pages, styles.css, site.js, favicon.svg and .nojekyll.
 3. In the repository: Settings > Pages > Source: "Deploy from a branch", branch "main", folder "/ (root)".
 4. Your site appears at https://<your-username>.github.io/<repository-name>/
-
-To change a project picture, replace the matching file inside the assets folder (keep the same file name).
 """)

@@ -59,10 +59,6 @@ function ProjectsPage() {
         ))}
       </div>
 
-      <p className="mt-10 border-t border-rule pt-4 font-mono text-[0.6875rem] uppercase tracking-wider text-muted-foreground">
-        Editor&apos;s note: the pictures on this page are concept illustrations. Real project photographs will replace them as they arrive.
-      </p>
-
       {projects.map((p) => (
         <ProjectPanel key={p.slug} project={p} />
       ))}

@@ -1,11 +1,11 @@
 import { createFileRoute, Link } from "@tanstack/react-router";
 import { ArrowRight } from "lucide-react";
-import hero from "@/assets/hero-quadruped.jpg";
 import { GearDivider } from "@/components/paper/Gear";
 import { Headline, Reveal, SectionLabel } from "@/components/paper/Headline";
 import { Sketch } from "@/components/paper/Sketch";
 import { projects } from "@/content/projects";
 import { pages, site } from "@/content/site";
+import { cn } from "@/lib/utils";
 
 const title = "The Hardik Times — Hardik Raval | Small Steps, Big Dreams";
 const description =
@@ -54,31 +54,16 @@ function FrontPage() {
         </p>
 
         <div className="mt-8 grid gap-8 border-t border-foreground pt-6 lg:grid-cols-12 lg:gap-0">
-          <Reveal className="lg:col-span-6 lg:pr-8">
-            <figure>
-              <div className="overflow-hidden border border-foreground">
-                <img
-                  src={hero}
-                  alt="Black-and-white image of a small four-legged walking robot on a workbench"
-                  width={1536}
-                  height={1024}
-                  className="news-photo aspect-[4/3] w-full object-cover"
-                />
-              </div>
-              <figcaption className="mt-2 flex items-start justify-between gap-4 font-mono text-[0.6875rem] uppercase tracking-wider text-muted-foreground">
-                <span>The quadruped walking robot, as imagined. Illustrative image, not a photograph of the build.</span>
-                <Sketch kind="dimension" className="hidden shrink-0 sm:block" />
-              </figcaption>
-            </figure>
-          </Reveal>
-
-          <div className="lg:col-span-3 lg:border-l lg:border-foreground lg:px-6">
-            <p className="kicker mb-3 font-medium">By Hardik Raval</p>
-            <p className="dropcap leading-relaxed">
+          <Reveal className="lg:col-span-7 lg:pr-8">
+            <p className="kicker mb-3 flex items-center justify-between gap-4 font-medium">
+              By Hardik Raval
+              <Sketch kind="dimension" className="hidden shrink-0 sm:block" />
+            </p>
+            <p className="dropcap text-lg leading-relaxed sm:text-xl">
               Hello! My name is Hardik Raval. I am a student and I love learning new things. I am interested in coding,
               Arduino, electronics, and creative projects.
             </p>
-            <p className="mt-4 leading-relaxed">
+            <p className="mt-4 text-lg leading-relaxed sm:text-xl">
               I believe that every small step helps us achieve big dreams.
             </p>
             <Link to="/projects" className="btn-ink mt-6 w-full sm:w-auto">
@@ -89,9 +74,9 @@ function FrontPage() {
                 Continue reading on A2
               </Link>
             </p>
-          </div>
+          </Reveal>
 
-          <aside aria-label="In this edition" className="lg:col-span-3 lg:border-l lg:border-foreground lg:pl-6">
+          <aside aria-label="In this edition" className="lg:col-span-5 lg:border-l lg:border-foreground lg:pl-6">
             <p className="kicker mb-3 border-b border-foreground pb-2 font-medium">In this edition</p>
             <ul>
               {inside.map((p) => (
@@ -135,16 +120,10 @@ function FrontPage() {
         </div>
         <div className="mt-8 grid gap-8 md:grid-cols-3 md:gap-0">
           {projects.slice(0, 3).map((p, i) => {
-            const cover = p.gallery[0];
             return (
               <Reveal key={p.slug} className={i > 0 ? "md:border-l md:border-foreground md:pl-6" : "md:pr-6"}>
-                <article className={i === 1 ? "md:pr-6" : undefined}>
-                  {cover ? (
-                    <Link to="/projects" className="block overflow-hidden border border-foreground" aria-label={`${p.title} — read on the Inventions page`}>
-                      <img src={cover.src} alt={cover.alt} loading="lazy" width={1254} height={836} className="news-photo aspect-[3/2] w-full object-cover" />
-                    </Link>
-                  ) : null}
-                  <p className="kicker mt-4 text-muted-foreground">
+                <article className={cn("border-t-4 border-foreground pt-4", i === 1 && "md:pr-6")}>
+                  <p className="kicker text-muted-foreground">
                     {p.category} · {p.status}
                   </p>
                   <h3 className="mt-2 font-display text-2xl font-black uppercase leading-none tracking-tight">{p.title}</h3>

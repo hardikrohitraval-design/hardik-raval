@@ -1,26 +1,11 @@
-import quadruped from "@/assets/p-quadruped.jpg";
-import tableCleaner from "@/assets/p-table-cleaner.jpg";
-import infoStation from "@/assets/p-info-station.jpg";
-import waterTank from "@/assets/p-water-tank.jpg";
-import streetLight from "@/assets/p-street-light.jpg";
-import counter from "@/assets/p-counter.jpg";
-import neonHighway from "@/assets/p-neon-highway.jpg";
-import portfolio from "@/assets/p-portfolio.jpg";
-import plateRobotics from "@/assets/plate-robotics.jpg";
-import plateElectronics from "@/assets/plate-electronics.jpg";
-import plateWeb from "@/assets/plate-web.jpg";
-
 /*
  * PROJECT ARTICLES
- * To add a story: copy one block below, change the text, and point `gallery`
- * at your images in src/assets. To use a real photograph, replace the image
- * file and update its caption. Nothing else needs to change.
+ * To add a story: copy one block below and change the text.
+ * The stories carry no pictures, at Hardik's request.
  */
 
 export const categories = ["Robotics", "Electronics", "Web"] as const;
 export type Category = (typeof categories)[number];
-
-export type GalleryImage = { src: string; alt: string; caption: string };
 
 export type Project = {
   slug: string;
@@ -31,27 +16,6 @@ export type Project = {
   article: string[];
   components: string[];
   technologies: string[];
-  gallery: GalleryImage[];
-};
-
-const ILLUSTRATION = "Concept illustration — not a photograph of the build.";
-
-const plates: Record<Category, GalleryImage> = {
-  Robotics: {
-    src: plateRobotics,
-    alt: "Robot parts laid out on a workbench",
-    caption: "From the robotics bench. Illustrative image.",
-  },
-  Electronics: {
-    src: plateElectronics,
-    alt: "A breadboard with jumper wires and small sensors",
-    caption: "From the electronics bench. Illustrative image.",
-  },
-  Web: {
-    src: plateWeb,
-    alt: "A laptop on a desk showing lines of code",
-    caption: "From the web desk. Illustrative image.",
-  },
 };
 
 export const projects: Project[] = [
@@ -68,10 +32,6 @@ export const projects: Project[] = [
     ],
     components: ["Arduino Uno", "Four legs, two joints per leg", "Front-facing obstacle detection"],
     technologies: ["Arduino programming", "Mechanical design", "Obstacle avoidance"],
-    gallery: [
-      { src: quadruped, alt: "Ink drawing of a four-legged walking robot", caption: ILLUSTRATION },
-      plates.Robotics,
-    ],
   },
   {
     slug: "robotic-arm",
@@ -85,7 +45,6 @@ export const projects: Project[] = [
     ],
     components: ["To be announced"],
     technologies: ["Robotics"],
-    gallery: [plates.Robotics],
   },
   {
     slug: "table-cleaning-robot",
@@ -99,10 +58,6 @@ export const projects: Project[] = [
     ],
     components: ["Arduino board", "Motors"],
     technologies: ["Arduino programming", "Robot building"],
-    gallery: [
-      { src: tableCleaner, alt: "Ink drawing of a small wheeled robot on a table", caption: ILLUSTRATION },
-      plates.Robotics,
-    ],
   },
   {
     slug: "smart-information-station",
@@ -116,10 +71,6 @@ export const projects: Project[] = [
     ],
     components: ["DHT11 sensor", "LDR", "PIR sensor", "I2C LCD"],
     technologies: ["Arduino programming", "Sensors", "Circuits"],
-    gallery: [
-      { src: infoStation, alt: "Ink drawing of sensors wired to a small display", caption: ILLUSTRATION },
-      plates.Electronics,
-    ],
   },
   {
     slug: "water-tank-overflow-alert",
@@ -133,10 +84,6 @@ export const projects: Project[] = [
     ],
     components: ["Water-level monitoring", "Alert signal"],
     technologies: ["Sensors", "Circuits"],
-    gallery: [
-      { src: waterTank, alt: "Ink drawing of a water tank with a level sensor", caption: ILLUSTRATION },
-      plates.Electronics,
-    ],
   },
   {
     slug: "smart-street-light",
@@ -150,10 +97,6 @@ export const projects: Project[] = [
     ],
     components: ["LDR sensor", "Light"],
     technologies: ["Sensors", "Circuits"],
-    gallery: [
-      { src: streetLight, alt: "Ink drawing of a street lamp with a light sensor", caption: ILLUSTRATION },
-      plates.Electronics,
-    ],
   },
   {
     slug: "digital-counter",
@@ -167,10 +110,6 @@ export const projects: Project[] = [
     ],
     components: ["Arduino", "Seven-segment display"],
     technologies: ["Arduino programming", "Circuits"],
-    gallery: [
-      { src: counter, alt: "Ink drawing of a seven-segment display on a breadboard", caption: ILLUSTRATION },
-      plates.Electronics,
-    ],
   },
   {
     slug: "neon-highway",
@@ -184,10 +123,6 @@ export const projects: Project[] = [
     ],
     components: ["Browser game"],
     technologies: ["HTML", "CSS", "JavaScript"],
-    gallery: [
-      { src: neonHighway, alt: "Ink drawing of a highway stretching to the horizon", caption: ILLUSTRATION },
-      plates.Web,
-    ],
   },
   {
     slug: "personal-portfolio",
@@ -201,9 +136,5 @@ export const projects: Project[] = [
     ],
     components: ["Website"],
     technologies: ["HTML", "CSS", "JavaScript"],
-    gallery: [
-      { src: portfolio, alt: "Ink drawing of a web page layout on a screen", caption: ILLUSTRATION },
-      plates.Web,
-    ],
   },
 ];

@@ -1,11 +1,3 @@
-import drawing from "@/assets/i-drawing.jpg";
-import football from "@/assets/i-football.jpg";
-import cricket from "@/assets/i-cricket.jpg";
-import gaming from "@/assets/i-gaming.jpg";
-import creative from "@/assets/i-creative.jpg";
-import robotics from "@/assets/plate-robotics.jpg";
-import electronics from "@/assets/plate-electronics.jpg";
-
 export const story = [
   "Hello! My name is Hardik Raval. I am a student and I love learning new things.",
   "I am interested in coding, Arduino, electronics, and creative projects. I enjoy making new things and trying different ideas. I like learning how technology works and improving my skills.",
@@ -32,11 +24,11 @@ export const journey = [
 ];
 
 export const interests = [
-  { title: "Drawing", image: drawing, alt: "A sketchbook with pencils", text: "Ideas often start on paper." },
-  { title: "Football", image: football, alt: "A football on a grass pitch", text: "A favourite sport." },
-  { title: "Cricket", image: cricket, alt: "A cricket bat and ball", text: "The other favourite." },
-  { title: "Gaming", image: gaming, alt: "A game controller on a desk", text: "Playing, and making games too." },
-  { title: "Robotics", image: robotics, alt: "Robot parts on a workbench", text: "Machines that move." },
-  { title: "Electronics", image: electronics, alt: "A breadboard with wires", text: "How technology works." },
-  { title: "Creative projects", image: creative, alt: "A desk with craft tools and models", text: "Making new things." },
+  { title: "Drawing", text: "Ideas often start on paper." },
+  { title: "Football", text: "A favourite sport." },
+  { title: "Cricket", text: "The other favourite." },
+  { title: "Gaming", text: "Playing, and making games too." },
+  { title: "Robotics", text: "Machines that move." },
+  { title: "Electronics", text: "How technology works." },
+  { title: "Creative projects", text: "Making new things." },
 ];
