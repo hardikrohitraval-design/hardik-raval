@@ -1,6 +1,6 @@
 // Everything the masthead, footer and contact page print lives here.
 export const site = {
-  name: "The Hardik Times",
+  name: "HARDIK.RAVAL\n\n",
   tagline: "Small Steps, Big Dreams.",
   concept: "Ideas, Technology & Creativity",
   edition: "The Creative Edition",
