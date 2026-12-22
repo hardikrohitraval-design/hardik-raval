@@ -75,7 +75,7 @@ function LettersPage() {
           <p className="kicker font-medium">Where to find me</p>
           <dl className="mt-3">
             <div className="border-t border-foreground py-4">
-              <dt className="kicker text-muted-foreground">GitHub</dt>
+              <dt className="kicker text-muted-foreground">NUMBER</dt>
               <dd className="mt-1">
                 <a href={site.github} target="_blank" rel="noopener noreferrer" className="inline-flex items-start gap-1 break-all font-display text-lg font-bold underline underline-offset-4">
                   {site.github.replace("https://", "")}

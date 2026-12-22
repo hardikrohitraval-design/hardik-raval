@@ -8,9 +8,9 @@ export const site = {
   established: "Est. 2026",
   author: "Hardik Raval",
   quote: "Curiosity is the beginning of every great creation.",
-  github: "https://hardikrohitraval-design.github.io/haedik-portfolio/",
+  github: "7096833970",
   // Leave empty until a real address is provided. The contact form sends to this address.
-  email: "",
+  email: "hardikrohitraval@gmail.com",
   // Add { label: "Instagram", href: "https://..." } entries when provided.
   socials: [] as { label: string; href: string }[],
 };
